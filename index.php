@@ -4,7 +4,7 @@
 $uniqueId = uniqid();
 
 // provide your shop's payment link here for API-free access
-$targetBaseUrl = "https://go.dv-net.dev/pay/store/32084a76-ece3-40b3-973a-0912610a7da9/$uniqueId";
+$targetBaseUrl = "https://demo.dv.net/pay/store/YOUR-ACTUAL-UUID-HERE/$uniqueId";
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 

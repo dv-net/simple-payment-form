@@ -14,12 +14,14 @@ It is compatible with legacy environments (**PHP 5.6+**) and requires zero exter
 
 1.  How to collect user data (Email, Amount, Currency) via a standard HTML form.
 2.  How to format that data into a query string.
-3.  How to redirect the user to the payment gateway (`go.dv-net.dev`) with the correct parameters.
+3.  How to redirect the user to the payment gateway (`demo.dv.net`) with the correct parameters.
 
 ## ⚙️ Setup & Configuration
 
 1.  **Download:** Save the code as `index.php`.
 2.  **Configure:** Open the file and locate the `$targetBaseUrl` variable at the top. You must replace the placeholder UUID with your actual Store ID.
+3. Don't forget to enable setting "Form without API is active" in your project's settings.
+You can find it in Project -> Your specific project -> Advanced settings.
 
 ```php
 // REQURED: Replace the UUID below with your actual store ID
